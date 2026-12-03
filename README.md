@@ -28,10 +28,5 @@ The prompt was refined through repeated test runs; results are tracked in [this 
 
 > 🔗 Related: **[AI_Engineering](https://github.com/leahlevovitz/AI_Engineering)**, the prompt-engineering lab with 5 versioned prompts for the same task.
 
-## 💡 What I learned
-- A small local model needs a very strict output contract. One extra word around the command makes the output useless for copy-paste.
-- Refusals need a fixed token (`UNSAFE_OR_UNCLEAR`) so the app can detect them, instead of a polite sentence that looks like an answer.
-- Keeping the prompt in its own file and logging every test run made prompt changes something I could measure, not guess.
-
 ---
 👩‍💻 Built by **Leah Levovitz** · [GitHub](https://github.com/leahlevovitz)
